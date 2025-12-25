@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Lounge | Book Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Book Button -->
+  <button id="bookBtn">Book Your Table</button>
+
+  <!-- Hidden Form  -->
+  <div id="formPopup" class="popup">
+    <form action="connect.php" method="post" class="form-container">
+      <h2>Reserve Your Table</h2>
+
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Phone:</label>
+      <input type="text" name="phone" required>
+
+      <label>Guests:</label>
+      <input type="number" name="guests" required>
+
+      <label>Date:</label>
+      <input type="date" name="date" required>
+
+      <button type="submit" class="submit">Submit</button>
+      <button type="button" id="closeBtn" class="close">Close</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

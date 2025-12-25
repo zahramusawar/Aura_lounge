@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Lounge | Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div id="top">
+    <div id="logo">
+      <img src="logo.png" alt="Aura Lounge Logo" width="50">
+    </div>
+
+    <div id="nav">
+      <a href="index.html" class="nav-link-active">Home</a>
+      <a href="menu.html" class="nav-link-active">Menu</a>
+      <a href="blog.html" class="nav-link-active">Blog</a>
+      <a href="contact.html" class="nav-link-active">ContactUs</a>
+      <a href="login.html" class="nav-link-active">LogIn</a>
+    </div>
+  </div>
+
+   <section class="cart-section">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <h3>Total Bill: Rs.<span id="totalBill">0</span></h3>
+  </section>
+  
+  <section class="menu-section">
+    <h1>Our Signature Menu</h1>
+    <p>Experience taste, quality, and elegance-all in one plate.</p>
+
+    <div class="menu-container" id="menuList">
+
+      <div class="dish">
+        <img src="italian pizza.png" alt="Pizza">
+        <h3>Italian Pizza</h3>
+        <p>Price: Rs.800</p>
+        <button class="addBtn" data-name="Italian Pizza" data-price="800">Add to Cart</button>
+      </div>
+      
+
+      <div class="dish">
+        <img src="cheese burger.png" alt="Burger">
+        <h3>Cheese Burger</h3>
+        <p>Price: Rs.650</p>
+        <button class="addBtn" data-name="Cheese Burger" data-price="650">Add to Cart</button>
+      </div>
+
+      <div class="dish">
+        <img src="creamyalfredopasta.png" alt="Pasta">
+        <h3>Creamy Alfredo Pasta</h3>
+        <p>Price: Rs.700</p>
+        <button class="addBtn" data-name="Alfredo Pasta" data-price="700">Add to Cart</button>
+      </div>
+
+      <div class="dish">
+        <img src="greek salad.png" alt="Greek Salad">
+        <h3>Greek Salad</h3>
+        <p>Price: Rs.550</p>
+        <button class="addBtn" data-name="Greek Salad" data-price="550">Add to Cart</button>
+      </div>
+
+      <div class="dish">
+        <img src="grilled steak.png" alt="Steak">
+        <h3>Grilled Steak</h3>
+        <p>Price: Rs.1200</p>
+        <button class="addBtn" data-name="Grilled Steak" data-price="1200">Add to Cart</button>
+      </div>
+
+      <div class="dish">
+        <img src="club sandwich.png" alt="Sandwich">
+        <h3>Club Sandwich</h3>
+        <p>Price: Rs.500</p>
+        <button class="addBtn" data-name="Club Sandwich" data-price="500">Add to Cart</button>
+      </div>
+
+      <div class="dish">
+        <img src="chocolate lava cake.png" alt="Dessert">
+        <h3>Chocolate Lava Cake</h3>
+        <p>Price: Rs.450</p>
+        <button class="addBtn" data-name="Lava Cake" data-price="450">Add to Cart</button>
+      </div>
+
+      <div class="dish">
+        <img src="coffee.png" alt="Coffee">
+        <h3>Coffee</h3>
+        <p>Price: Rs.300</p>
+        <button class="addBtn" data-name="Coffee" data-price="300">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>
